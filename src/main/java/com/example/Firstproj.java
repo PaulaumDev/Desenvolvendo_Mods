@@ -20,5 +20,6 @@ public class Firstproj implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+		System.out.println("Hello World from mod!");
 	}
 }
